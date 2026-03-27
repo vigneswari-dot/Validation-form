@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Validation</title>
+  <link rel="stylesheet" href="validation.css">
+</head>
+<body>
+
+<form onsubmit="return check()">
+  Name: <input type="text" id="name"><br><br>
+  Email: <input type="text" id="email"><br><br>
+  phone:<input type="text" id="phone"><br><br>
+  <button>Submit</button>
+
+</form>
+
+<script>
+function check() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let phone=document.getElementById("phone").value;
+
+  if (name == "") {
+    alert("Enter your name");
+    return false;
+  }
+
+  if (email == "") {
+    alert("Enter your email");
+    return false;
+  }
+  if(phone==""){
+  alert("Enter your phone");
+return false;
+  }
+
+  alert("Form Submitted Successfully"); 
+return true; 
+
+  return true;
+}
+</script>
+
+</body>
+</html>
